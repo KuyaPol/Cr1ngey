@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Cr1ngey
+- 👋 Hi, I’m Soji
 - 👀 I’m interested in ... Software programming
 - 🌱 I’m currently learning ... Javascript / Python
 - 💞️ I’m looking to collaborate on ...
